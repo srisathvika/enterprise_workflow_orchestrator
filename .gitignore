@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+*.db
+*.joblib
+.DS_Store
+.env.example
+RESULTS_TEMPLATE.md
